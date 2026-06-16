@@ -1,0 +1,46 @@
+# Variables d'environnement (clés API — NE JAMAIS COMMITTER)
+.env
+.env.*
+!.env.example
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Fichiers backup/archive
+*.backup
+streamlit_app.py.backup
+
+# Hugging Face / Torch
+.cache/
+.cache/**
+**/.cache/**
+**/huggingface/**
+**/torch/**
+
+# Modèles locaux
+models/
+models/**
+*.pt
+*.bin
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# Node
+node_modules/
+
+# Sessions utilisateur (données locales)
+sessions/
+
+# Cache GenAI
+genai_cache.json
+
+# OS
+.DS_Store

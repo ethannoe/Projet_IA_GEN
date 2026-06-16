@@ -1,0 +1,195 @@
+{
+  "version": "3.0.0",
+  "lastUpdated": "2026-06-15",
+  "description": "AISCA v3 — 5 blocs Data & IA, 5 métiers, 15 questions (5 Likert + 5 ouvertes + 5 QCM).",
+
+  "blocs": [
+    {
+      "id": "B1",
+      "nom": "Data Science & Machine Learning",
+      "description": "Modélisation ML/DL, évaluation de modèles, Python scientifique.",
+      "poids": 1.1,
+      "competences": [
+        { "id": "C01", "nom": "Python scientifique", "description": "NumPy, Pandas, scikit-learn pour la manipulation et la modélisation de données" },
+        { "id": "C02", "nom": "Algorithmes ML", "description": "Classification, régression, clustering, évaluation et sélection de modèles" },
+        { "id": "C03", "nom": "Deep Learning", "description": "Réseaux de neurones, PyTorch ou TensorFlow, entraînement et fine-tuning" },
+        { "id": "C04", "nom": "Statistiques & probabilités", "description": "Tests statistiques, distributions, corrélations, inférence bayésienne" }
+      ]
+    },
+    {
+      "id": "B2",
+      "nom": "NLP & IA Générative",
+      "description": "Traitement du langage, embeddings, LLM et applications génératives.",
+      "poids": 1.15,
+      "competences": [
+        { "id": "C05", "nom": "NLP & prétraitement texte", "description": "Tokenisation, lemmatisation, nettoyage, pipeline de texte" },
+        { "id": "C06", "nom": "Embeddings & sémantique", "description": "Word2Vec, GloVe, SBERT, similarité cosinus et clustering sémantique" },
+        { "id": "C07", "nom": "LLM & IA Générative", "description": "Prompting, fine-tuning, Transformers (BERT/GPT), API Gemini/OpenAI" },
+        { "id": "C08", "nom": "RAG & agents IA", "description": "Retrieval-Augmented Generation, orchestration LangChain, bases vectorielles" }
+      ]
+    },
+    {
+      "id": "B3",
+      "nom": "Data Engineering",
+      "description": "Pipelines de données, entrepôts, traitements distribués et stockage.",
+      "poids": 1.0,
+      "competences": [
+        { "id": "C09", "nom": "SQL & bases de données", "description": "Modélisation relationnelle, requêtes avancées, optimisation" },
+        { "id": "C10", "nom": "ETL & orchestration", "description": "Conception de flux de données, Airflow, Prefect, scheduling" },
+        { "id": "C11", "nom": "Cloud data & stockage", "description": "S3, BigQuery, Snowflake, traitements serverless managés" },
+        { "id": "C12", "nom": "Big Data & Spark", "description": "Jobs batch et streaming distribués, Kafka, Flink" }
+      ]
+    },
+    {
+      "id": "B4",
+      "nom": "Analyse & Visualisation",
+      "description": "Exploration de données, dashboards et communication des insights.",
+      "poids": 1.0,
+      "competences": [
+        { "id": "C13", "nom": "Data visualisation", "description": "Plotly, Matplotlib, Seaborn, Power BI, Tableau — graphiques analytiques" },
+        { "id": "C14", "nom": "Analyse exploratoire (EDA)", "description": "Nettoyage, détection d'anomalies, corrélations, profiling de données" },
+        { "id": "C15", "nom": "Reporting & storytelling", "description": "Communication des résultats à des audiences non techniques" },
+        { "id": "C16", "nom": "Tableaux de bord interactifs", "description": "Dashboards dynamiques, KPIs, actualisation automatique" }
+      ]
+    },
+    {
+      "id": "B5",
+      "nom": "MLOps & Déploiement IA",
+      "description": "Industrialisation des modèles ML, suivi d'expériences et CI/CD IA.",
+      "poids": 1.05,
+      "competences": [
+        { "id": "C17", "nom": "Suivi d'expériences ML", "description": "MLflow, DVC, versioning de modèles et de datasets" },
+        { "id": "C18", "nom": "Déploiement de modèles", "description": "API REST (FastAPI), Docker, Kubernetes, serving de modèles" },
+        { "id": "C19", "nom": "CI/CD pour ML", "description": "Pipelines automatisés de test et déploiement, GitHub Actions" },
+        { "id": "C20", "nom": "Monitoring ML", "description": "Détection de data drift, métriques en production, alerting" }
+      ]
+    }
+  ],
+
+  "metiers": [
+    {
+      "id": "M1",
+      "titre": "Data Scientist",
+      "description": "Conçoit et entraîne des modèles ML/DL pour extraire des insights et prédire des comportements",
+      "niveau": "Intermédiaire",
+      "competencesRequises": ["C01", "C02", "C03", "C04", "C13", "C14"],
+      "blocsClés": ["B1", "B4"],
+      "seuilMinimum": 0.50
+    },
+    {
+      "id": "M2",
+      "titre": "NLP Engineer",
+      "description": "Développe des systèmes de traitement du langage naturel et des applications d'IA générative",
+      "niveau": "Intermédiaire",
+      "competencesRequises": ["C05", "C06", "C07", "C08", "C01", "C03"],
+      "blocsClés": ["B2", "B1"],
+      "seuilMinimum": 0.50
+    },
+    {
+      "id": "M3",
+      "titre": "Data Engineer",
+      "description": "Conçoit et maintient les pipelines de données, entrepôts et infrastructures data",
+      "niveau": "Intermédiaire",
+      "competencesRequises": ["C09", "C10", "C11", "C12", "C17", "C18"],
+      "blocsClés": ["B3", "B5"],
+      "seuilMinimum": 0.50
+    },
+    {
+      "id": "M4",
+      "titre": "ML Engineer",
+      "description": "Industrialise les modèles ML en production avec robustesse et observabilité",
+      "niveau": "Intermédiaire",
+      "competencesRequises": ["C01", "C02", "C03", "C17", "C18", "C19", "C20"],
+      "blocsClés": ["B1", "B5"],
+      "seuilMinimum": 0.50
+    },
+    {
+      "id": "M5",
+      "titre": "AI Engineer",
+      "description": "Intègre des LLM et solutions d'IA générative dans des applications métier via RAG et agents",
+      "niveau": "Senior",
+      "competencesRequises": ["C06", "C07", "C08", "C17", "C18", "C19"],
+      "blocsClés": ["B2", "B5"],
+      "seuilMinimum": 0.55
+    }
+  ],
+
+  "questions": {
+    "likert": [
+      { "id": "Q_L1", "texte": "Quel est votre niveau en Python scientifique et Machine Learning (NumPy, Pandas, scikit-learn, modélisation) ?", "competencesLiees": ["C01", "C02"], "bloc": "B1" },
+      { "id": "Q_L2", "texte": "Quel est votre niveau en NLP et IA Générative (embeddings, LLM, RAG, prompting) ?", "competencesLiees": ["C06", "C07"], "bloc": "B2" },
+      { "id": "Q_L3", "texte": "Quel est votre niveau en Data Engineering (SQL, ETL, pipelines, cloud data) ?", "competencesLiees": ["C09", "C10"], "bloc": "B3" },
+      { "id": "Q_L4", "texte": "Quel est votre niveau en analyse de données et visualisation (EDA, dashboards, reporting) ?", "competencesLiees": ["C13", "C14"], "bloc": "B4" },
+      { "id": "Q_L5", "texte": "Quel est votre niveau en MLOps et déploiement (Docker, CI/CD, serving, monitoring) ?", "competencesLiees": ["C17", "C18"], "bloc": "B5" }
+    ],
+    "ouvertes": [
+      {
+        "id": "Q_O1",
+        "texte": "Décrivez un projet de Machine Learning ou d'analyse de données que vous avez réalisé (algorithmes utilisés, résultats, outils).",
+        "blocsLies": ["B1", "B4"],
+        "minWords": 0
+      },
+      {
+        "id": "Q_O2",
+        "texte": "Décrivez votre expérience avec le NLP, les LLM ou l'IA Générative (modèles, cas d'usage, outils utilisés).",
+        "blocsLies": ["B2"],
+        "minWords": 0
+      },
+      {
+        "id": "Q_O3",
+        "texte": "Décrivez un pipeline de données ou une infrastructure data que vous avez conçu ou maintenu (sources, transformations, destination).",
+        "blocsLies": ["B3"],
+        "minWords": 0
+      },
+      {
+        "id": "Q_O4",
+        "texte": "Comment avez-vous déployé ou industrialisé un modèle ML ou une API IA en production ? (architecture, outils, monitoring)",
+        "blocsLies": ["B5"],
+        "minWords": 0
+      },
+      {
+        "id": "Q_O5",
+        "texte": "Décrivez une analyse exploratoire ou un dashboard que vous avez réalisé et les insights que vous en avez tirés.",
+        "blocsLies": ["B4"],
+        "minWords": 0
+      }
+    ],
+    "choixMultiples": [
+      {
+        "id": "Q_C1",
+        "texte": "Quels frameworks ML/DL avez-vous utilisés en pratique ?",
+        "options": ["scikit-learn", "PyTorch", "TensorFlow/Keras", "XGBoost/LightGBM"],
+        "competencesLiees": ["C02", "C03"],
+        "bloc": "B1"
+      },
+      {
+        "id": "Q_C2",
+        "texte": "Quels outils NLP / LLM avez-vous utilisés ?",
+        "options": ["Hugging Face Transformers", "LangChain", "OpenAI API", "Ollama (local)"],
+        "competencesLiees": ["C06", "C07", "C08"],
+        "bloc": "B2"
+      },
+      {
+        "id": "Q_C3",
+        "texte": "Quels outils Data Engineering avez-vous maîtrisés ?",
+        "options": ["Apache Spark", "Airflow / Prefect", "dbt", "Kafka / Flink"],
+        "competencesLiees": ["C10", "C12"],
+        "bloc": "B3"
+      },
+      {
+        "id": "Q_C4",
+        "texte": "Quels outils de visualisation utilisez-vous ?",
+        "options": ["Plotly / Dash", "Matplotlib / Seaborn", "Power BI", "Tableau"],
+        "competencesLiees": ["C13", "C16"],
+        "bloc": "B4"
+      },
+      {
+        "id": "Q_C5",
+        "texte": "Quels outils MLOps / déploiement avez-vous mis en pratique ?",
+        "options": ["MLflow", "DVC", "Docker / Kubernetes", "GitHub Actions (CI ML)"],
+        "competencesLiees": ["C17", "C18", "C19"],
+        "bloc": "B5"
+      }
+    ]
+  }
+}
