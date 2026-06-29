@@ -50,7 +50,7 @@ with right:
           <p>Répondez précisément dans les questions ouvertes : l'analyse sémantique
           détecte vos compétences à partir du vocabulaire technique utilisé.</p>
           <p style='margin-top:10px'>Si vous n'avez pas d'expérience dans un domaine,
-          cochez la case dédiée — ce domaine ne sera pas pénalisé.</p>
+          cochez la case dédiée  ce domaine ne sera pas pénalisé.</p>
         </div>
         """,
         unsafe_allow_html=True,

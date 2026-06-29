@@ -18,7 +18,7 @@ st.markdown(
     "<p style='color:var(--text-3);margin-bottom:24px'>"
     "Ces descriptions sont analysées par SBERT pour détecter vos compétences sémantiquement. "
     "Mentionnez les <strong>outils</strong>, <strong>algorithmes</strong> et "
-    "<strong>résultats concrets</strong> — plus vous êtes précis, meilleur est le scoring."
+    "<strong>résultats concrets</strong>  plus vous êtes précis, meilleur est le scoring."
     "</p>",
     unsafe_allow_html=True,
 )

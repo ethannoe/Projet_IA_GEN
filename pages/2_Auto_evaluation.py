@@ -16,8 +16,8 @@ ui.render_stepper("auto")
 st.title("Auto-évaluation")
 st.markdown(
     "<p style='color:var(--text-3);margin-bottom:24px'>"
-    "Positionnez-vous honnêtement sur l'échelle <strong>1 — Débutant</strong> à "
-    "<strong>5 — Expert</strong>. Ces réponses initialisent le scoring par domaine."
+    "Positionnez-vous honnêtement sur l'échelle <strong>1 = Débutant</strong> à "
+    "<strong>5 = Expert</strong>. Ces réponses initialisent le scoring par domaine."
     "</p>",
     unsafe_allow_html=True,
 )

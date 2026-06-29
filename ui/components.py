@@ -175,8 +175,8 @@ def likert_row(question_id: str, label: str, helper: str | None = None):
         horizontal=True,
         label_visibility="collapsed",
         format_func=lambda x: {
-            1: "1 — Débutant", 2: "2 — Novice", 3: "3 — Intermédiaire",
-            4: "4 — Avancé",   5: "5 — Expert",
+            1: "1  Débutant", 2: "2  Novice", 3: "3  Intermédiaire",
+            4: "4  Avancé",   5: "5  Expert",
         }[x],
     )
     st.session_state["responses"]["likert"][question_id] = int(value)
